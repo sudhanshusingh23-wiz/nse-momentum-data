@@ -1,17 +1,17 @@
 {
-  "built_at_utc": "2026-12-11T06:56:55.271762+00:00",
-  "bhavcopy_files": 1538,
-  "index_files": 1466,
-  "panel_sessions": 1464,
-  "panel_symbols": 3737,
-  "latest_session": "2026-12-10",
+  "built_at_utc": "2026-12-12T06:55:33.028342+00:00",
+  "bhavcopy_files": 1539,
+  "index_files": 1467,
+  "panel_sessions": 1465,
+  "panel_symbols": 3742,
+  "latest_session": "2026-12-11",
   "corporate_action_events": 568,
   "symbols_cap_classified": 500,
-  "stale_symbols": 714,
+  "stale_symbols": 715,
   "warnings": [
     "74 bhavcopy file(s) carried a different DATE1 to their filename and were rejected - almost always NSE serving the prior session for a market holiday. See artifacts/phantom_sessions.csv.",
     "unrecognised NSE series present and excluded: P1. Decide explicitly whether these belong in the panel.",
-    "397 row(s) in caps.csv have dlv_adv_cr > adv_cr, which is impossible - the two columns are on different windows.",
-    "714 symbol(s) stale (no data for >10 sessions); 46 went stale in the last 120 days. See artifacts/stale_symbols.csv. A stale symbol yields NaN ADV and is silently skipped by every liquidity gate."
+    "388 row(s) in caps.csv have dlv_adv_cr > adv_cr, which is impossible - the two columns are on different windows.",
+    "715 symbol(s) stale (no data for >10 sessions); 47 went stale in the last 120 days. See artifacts/stale_symbols.csv. A stale symbol yields NaN ADV and is silently skipped by every liquidity gate."
   ]
 }

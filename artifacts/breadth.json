@@ -1,11 +1,11 @@
 {
-  "asof": "2026-12-22",
+  "asof": "2026-12-23",
   "universe": "NIFTY500",
-  "pct_above_200dma": 42.14,
+  "pct_above_200dma": 42.94,
   "pct_above_50dma": 44.47,
   "pct_above_50dma_10s_ago": 60.56,
   "delta_10s_pp": -16.1,
-  "pct_within_10pct_of_52w_high": 27.02,
+  "pct_within_10pct_of_52w_high": 28.43,
   "denominator_200dma": 496,
   "denominator_50dma": 497,
   "constituents_in_list": 500,
@@ -15,7 +15,7 @@
   "ca_flagged_symbols": [
     "POLICYBZR"
   ],
-  "sessions_in_panel": 1472,
+  "sessions_in_panel": 1473,
   "method": "computed_from_panel",
   "warnings": []
 }
